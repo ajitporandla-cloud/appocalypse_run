@@ -1457,9 +1457,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1464459097310058465}
     m_Modifications:
-    - target: {fileID: 8229964327076705305, guid: db1366c533310494bac391c589342297, type: 3}
-      propertyPath: m_DynamicOccludee
-      value: 0
+    - target: {fileID: 3694405637264322527, guid: db1366c533310494bac391c589342297, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 8243641918092363719, guid: db1366c533310494bac391c589342297, type: 3}
       propertyPath: m_Name
