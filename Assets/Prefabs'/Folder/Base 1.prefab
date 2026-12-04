@@ -2226,6 +2226,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_Road_01 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 7546776659799697786, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a2aace2cbab93c640996780da6ca6670, type: 2}
     - target: {fileID: 7594138887840662360, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
       propertyPath: m_Name
       value: SM_Env_Road_01 (3)

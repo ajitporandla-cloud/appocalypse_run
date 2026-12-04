@@ -1168,6 +1168,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1441242545596904047, guid: af169be12f376ce46a3e6b4bee8b8ffe, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 52a0d9f378af2ca4fa43ded90b1635cb, type: 3}
+    - target: {fileID: 1441242545596904047, guid: af169be12f376ce46a3e6b4bee8b8ffe, type: 3}
+      propertyPath: m_FillAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3318073759962763881, guid: af169be12f376ce46a3e6b4bee8b8ffe, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 52a0d9f378af2ca4fa43ded90b1635cb, type: 3}
+    - target: {fileID: 3318073759962763881, guid: af169be12f376ce46a3e6b4bee8b8ffe, type: 3}
+      propertyPath: m_FillAmount
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7418182561580752784, guid: af169be12f376ce46a3e6b4bee8b8ffe, type: 3}
       propertyPath: m_Size.z
       value: 0.13728929
@@ -1189,6 +1205,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 816622233}
     m_Modifications:
+    - target: {fileID: 1170547195254531081, guid: 39bd7cb60b7d9c444a1b289d0261892b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 484e3183d41b9e949800e14032f1a403, type: 2}
     - target: {fileID: 6405363107752297382, guid: 39bd7cb60b7d9c444a1b289d0261892b, type: 3}
       propertyPath: m_Name
       value: Base 1
@@ -1418,6 +1438,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 816622233}
     m_Modifications:
+    - target: {fileID: 4094008091725826501, guid: e981a0391b967b9408c78e3559106684, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 90abb4dec0394b54daba2c24ce40112c, type: 2}
     - target: {fileID: 6405363107752297382, guid: e981a0391b967b9408c78e3559106684, type: 3}
       propertyPath: m_Name
       value: Base 3

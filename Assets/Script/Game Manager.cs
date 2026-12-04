@@ -43,7 +43,7 @@ public class GameManager : MonoBehaviour
         }
         foreach (GameObject baseprefab in basePrefabList)
         {
-            for(int i = 0; i < 5; i++)
+            for(int i = 0; i < 3; i++)
             {
                 GameObject newbase = Instantiate(baseprefab, new Vector3(0, -1000, 0), Quaternion.identity, basePoolParent);
                 newbase.gameObject.SetActive(false);
