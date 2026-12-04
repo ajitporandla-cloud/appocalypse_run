@@ -323,6 +323,7 @@ Transform:
   - {fileID: 6447499692137353673}
   - {fileID: 6447895830072073069}
   - {fileID: 6441435039346977535}
+  - {fileID: 6812544842475530190}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!95 &6352214857209669337
@@ -412,6 +413,8 @@ MonoBehaviour:
   - {fileID: 6445437796492032973}
   - {fileID: 6445469177241804847}
   - {fileID: 6445382356252079355}
+  zombieHair: {fileID: 6445214463592129767}
+  deathParticle: {fileID: 3193548067608676091}
 --- !u!1 &6444940248698294927
 GameObject:
   m_ObjectHideFlags: 0
@@ -2385,3 +2388,115 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6441361569626965131}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6569413928292793152
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6447885492314359493}
+    m_Modifications:
+    - target: {fileID: 10665760945220305, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 124588883941048028, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.318
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1726108308048857265, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_Name
+      value: Zombie Death VFX
+      objectReference: {fileID: 0}
+    - target: {fileID: 1726108308048857265, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2454406008156142734, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3523585698418171841, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3613150209811288640, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283348141310417021, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4828664555107928575, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5928109103615046958, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960859367881160920, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8609470874666827195, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1340689231902283808, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+--- !u!198 &3193548067608676091 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 8609470874666827195, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+  m_PrefabInstance: {fileID: 6569413928292793152}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6812544842475530190 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 405388123649432718, guid: 488cec56ae167d444aa20d4b26440063, type: 3}
+  m_PrefabInstance: {fileID: 6569413928292793152}
+  m_PrefabAsset: {fileID: 0}

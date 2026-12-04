@@ -1,10 +1,14 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Collections;
 
 public class ZombieRandomizer : MonoBehaviour
 {
     [SerializeField] List<GameObject> zombieList;
+    [SerializeField] GameObject zombieHair;
     Animator zombieAnimator;
+    [SerializeField] ParticleSystem deathParticle;
+    int currentZombieIndex;
 
     private void OnEnable()
     {
@@ -13,23 +17,14 @@ public class ZombieRandomizer : MonoBehaviour
         SpawnZombie();
     }
 
-    private void Update()
-    {
-        //this.transform.LookAt(GameManager.instance.playerMovement.transform, new Vector3(0, Time.deltaTime, 0f));
-    }
-
     void SpawnZombie()
     {
         for (int i = 0; i < zombieList.Count; i++)
             zombieList[i].SetActive(false);
 
-        int random = UnityEngine.Random.Range(0, zombieList.Count);
-        zombieList[random].SetActive(true);
-    }
-
-    void AnimationController()
-    {
-
+        currentZombieIndex = UnityEngine.Random.Range(0, zombieList.Count);
+        zombieList[currentZombieIndex].SetActive(true);
+        zombieHair.SetActive(true);
     }
 
     private void OnTriggerEnter(Collider other)
@@ -40,9 +35,23 @@ public class ZombieRandomizer : MonoBehaviour
         }
         else if(other.CompareTag("ShootDetection"))
         {
-            zombieAnimator.SetTrigger("Die");
+            if(GameManager.instance.playerMovement.isjumping)
+                return;
+
+            GameManager.instance.playerMovement.shootParticle.SetActive(true);
+            zombieList[currentZombieIndex].SetActive(false);
+            zombieHair.SetActive(false);
+            StartCoroutine(ShowParticle());
             GameManager.instance.totalAmmo -= 1;
             UIManager.Instance.UpdateAmmoUI(-0.1f);
         }
+    }
+
+    IEnumerator ShowParticle()
+    {
+        deathParticle.gameObject.SetActive(true);
+        yield return new WaitForSeconds(0.5f);
+        deathParticle.gameObject.SetActive(false);
+        GameManager.instance.playerMovement.shootParticle.SetActive(false);
     }
 }

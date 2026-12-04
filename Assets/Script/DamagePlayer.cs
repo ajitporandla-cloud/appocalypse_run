@@ -33,7 +33,7 @@ public class DamagePlayer : MonoBehaviour
         {
             PlayerHealth playerHealth = other.gameObject.GetComponent<PlayerHealth>();
             //DealDamage(playerHealth);
-            Instantiate(explosionEffect, transform.position, Quaternion.identity);
+            //Instantiate(explosionEffect, transform.position, Quaternion.identity);
             gameObject.SetActive(false);
         }
     } 

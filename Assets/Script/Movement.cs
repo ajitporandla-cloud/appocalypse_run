@@ -14,6 +14,7 @@ public class Movement : MonoBehaviour
     private float startX;
     //public ParticleSystem movementLines;
     public float high;
+    public GameObject shootParticle;
 
     void Start()
     {
