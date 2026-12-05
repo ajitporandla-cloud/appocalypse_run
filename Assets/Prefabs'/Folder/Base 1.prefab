@@ -1677,6 +1677,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1428692964412570, guid: 3c8cbdd59e10c2849ac414015c0736d9, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4816138026831783284}
+    - targetCorrespondingSourceObject: {fileID: 1428692964412570, guid: 3c8cbdd59e10c2849ac414015c0736d9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9013293966354985152}
   m_SourcePrefab: {fileID: 100100000, guid: 3c8cbdd59e10c2849ac414015c0736d9, type: 3}
 --- !u!4 &5783822104854047741 stripped
 Transform:
@@ -1736,6 +1739,20 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &9013293966354985152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5787676626504803389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
+  damageAmount: 1
+  explosionEffect: {fileID: 0}
 --- !u!1001 &6591397178870300623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1864,6 +1881,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1428597106796134, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6447617014619597609}
+    - targetCorrespondingSourceObject: {fileID: 1428597106796134, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4972515707328486139}
   m_SourcePrefab: {fileID: 100100000, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
 --- !u!1 &6612745927039333085 stripped
 GameObject:
@@ -1918,6 +1938,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.92663777, y: 0.90290755, z: 1.9841136}
   m_Center: {x: 0, y: 0.45145378, z: -0.00000023841858}
+--- !u!114 &4972515707328486139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6612745927039333085}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
+  damageAmount: 1
+  explosionEffect: {fileID: 0}
 --- !u!4 &6615529178877093889 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4282131655670970, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
@@ -1993,6 +2027,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1428597106796134, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3383724268572145347}
+    - targetCorrespondingSourceObject: {fileID: 1428597106796134, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2364717165555988768}
   m_SourcePrefab: {fileID: 100100000, guid: c5a40ef86ab695345bd5b16cad928d19, type: 3}
 --- !u!4 &7840901663994036943 stripped
 Transform:
@@ -2052,6 +2089,20 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &2364717165555988768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7843686545835300883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
+  damageAmount: 1
+  explosionEffect: {fileID: 0}
 --- !u!1001 &8684372864732237171
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2152,6 +2203,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6225836045485794674, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 988902681041553659}
     - targetCorrespondingSourceObject: {fileID: 7559976876448709680, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6813648523444604299}
@@ -2161,6 +2215,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7559976876448709680, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2710090136960473317}
+    - targetCorrespondingSourceObject: {fileID: 7559976876448709680, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6712991644829006328}
   m_SourcePrefab: {fileID: 100100000, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
 --- !u!1 &1184299307135430979 stripped
 GameObject:
@@ -2229,6 +2286,39 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
   damageAmount: 1
   explosionEffect: {fileID: 3405741508510058377, guid: 9623d638db465c24b97cdc0fb1050f1b, type: 3}
+--- !u!114 &6712991644829006328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1184299307135430979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
+  damageAmount: 0
+  explosionEffect: {fileID: 0}
+--- !u!1 &3378698068804823041 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6225836045485794674, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}
+  m_PrefabInstance: {fileID: 8684372864732237171}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &988902681041553659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3378698068804823041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
+  damageAmount: 1
+  explosionEffect: {fileID: 0}
 --- !u!4 &5474436379799734107 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3709855560977893928, guid: 62ef7f8a51a04db48b10d1a335218285, type: 3}

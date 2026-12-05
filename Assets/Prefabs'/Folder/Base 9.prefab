@@ -596,6 +596,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1319633399095954, guid: d26edc8297d193f43a6116dca7d7c722, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1896292024952515364}
+    - targetCorrespondingSourceObject: {fileID: 1319633399095954, guid: d26edc8297d193f43a6116dca7d7c722, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5000129170134248558}
   m_SourcePrefab: {fileID: 100100000, guid: d26edc8297d193f43a6116dca7d7c722, type: 3}
 --- !u!4 &54668919556026727 stripped
 Transform:
@@ -655,6 +658,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.7142243, y: 2.4881084, z: 4.734266}
   m_Center: {x: -0.00000023841858, y: 1.4883078, z: 0.061489947}
+--- !u!114 &5000129170134248558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 56615086153273227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
 --- !u!1001 &149726041642795260
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1459,7 +1474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8246707236484415569, guid: db1366c533310494bac391c589342297, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 7.41
+      value: 5.8
       objectReference: {fileID: 0}
     - target: {fileID: 8246707236484415569, guid: db1366c533310494bac391c589342297, type: 3}
       propertyPath: m_LocalRotation.w

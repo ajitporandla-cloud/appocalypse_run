@@ -514,6 +514,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1303663450289950, guid: 7ca9915df67a66d43991170ba2400f17, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6667398460353514162}
+    - targetCorrespondingSourceObject: {fileID: 1303663450289950, guid: 7ca9915df67a66d43991170ba2400f17, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6575568702379495031}
   m_SourcePrefab: {fileID: 100100000, guid: 7ca9915df67a66d43991170ba2400f17, type: 3}
 --- !u!1 &956079104156159937 stripped
 GameObject:
@@ -566,8 +569,20 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.067478225, y: 0.59542674, z: 0.067604944}
-  m_Center: {x: -0.00069484755, y: 2.5263077e-12, z: -0.0032170014}
+  m_Size: {x: 0.067478225, y: 0.59542674, z: 0.04178686}
+  m_Center: {x: -0.00069484755, y: 3.4273118e-12, z: 0.009692059}
+--- !u!114 &6575568702379495031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 956079104156159937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
 --- !u!4 &959019157603989601 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4243677962371262, guid: 7ca9915df67a66d43991170ba2400f17, type: 3}
@@ -1567,7 +1582,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1741693452841693106, guid: c4ed38c72957f2241ad144a1614956d9, type: 3}
       propertyPath: m_Intensity
-      value: 0
+      value: 0.2774194
       objectReference: {fileID: 0}
     - target: {fileID: 8764043878647920493, guid: c4ed38c72957f2241ad144a1614956d9, type: 3}
       propertyPath: m_Name
@@ -2193,8 +2208,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.102881, y: 4.16576, z: 9.393893}
-  m_Center: {x: 0.00000005376178, y: 2.202782, z: -0.69877553}
+  m_Size: {x: 3.102881, y: 2.947473, z: 9.393893}
+  m_Center: {x: 7.077626e-14, y: 1.5936325, z: -0.69877535}
 --- !u!54 &3888046091376902008
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2234,5 +2249,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c4771bdb35beff7408d3caba439ef2da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamagePlayer
-  damageAmount: 1
-  explosionEffect: {fileID: 0}

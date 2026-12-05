@@ -17,6 +17,7 @@ public class GameManager : MonoBehaviour
     public List<GameObject> powerupPrefab;
     public int totalAmmo = 0;
     public Movement playerMovement;
+    public bool isDeath;
     
     private void Start()
     {

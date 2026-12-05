@@ -15,6 +15,7 @@ public class Movement : MonoBehaviour
     //public ParticleSystem movementLines;
     public float high;
     public GameObject shootParticle;
+    public ParticleSystem playerCollisionVFX;
 
     void Start()
     {
@@ -23,7 +24,7 @@ public class Movement : MonoBehaviour
     }
     void Update()
     {
-        if (GameManager.instance.isPaused)
+        if (GameManager.instance.isPaused || GameManager.instance.isDeath)
             return;
 
         transform.Translate(transform.forward * speed * Time.deltaTime);
