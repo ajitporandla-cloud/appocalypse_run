@@ -2089,7 +2089,7 @@ GameObject:
   - component: {fileID: 1751698573}
   - component: {fileID: 1751698572}
   m_Layer: 0
-  m_Name: MusicManager
+  m_Name: AudioManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
