@@ -116,12 +116,12 @@ TextureImporter:
       name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 900
-        height: 1600
+        x: 33
+        y: 1022
+        width: 434
+        height: 181
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -134,11 +134,143 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1226
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356ae334f0b40104a8f6c77775268a39
+      internalID: -1736097539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1226
+        width: 12
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68c32cd6f59c61e43b030f48a82feae9
+      internalID: -1110987236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_3
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1226
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a59125c105b03f848aff1af0dd8e671c
+      internalID: 1301953559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_4
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1158
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b76e51351c99514ba3bb7b91ece093d
+      internalID: 1356272318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 990
+        width: 12
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf278085e7e1aff4c815a098f27449d1
+      internalID: 1356084194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_6
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 990
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c02abb9bdd4cee41b51e811b1a6215b
+      internalID: 1661097495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c0f1e7a4e4764934cab20836a01ebd52
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +278,17 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_0: -3024510038301606715
+      WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_1: -1736097539
+      WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_2: -1110987236
+      WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_3: 1301953559
+      WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_4: 1356272318
+      WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_5: 1356084194
+      WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_6: 1661097495
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
