@@ -116,10 +116,10 @@ TextureImporter:
       name: WhatsApp Image 2026-12-07 at 4.21.01 PM (2)_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 1022
-        width: 434
-        height: 181
+        x: 23
+        y: 1015
+        width: 455
+        height: 197
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

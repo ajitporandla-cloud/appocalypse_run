@@ -116,12 +116,12 @@ TextureImporter:
       name: WhatsApp Image 2026-12-07 at 4.21.01 PM_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 900
-        height: 1600
+        x: 36
+        y: 709
+        width: 429
+        height: 170
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 06fdd4db260b9a343a56fe18c587a5c5
     internalID: 0
     vertices: []
     indices: 
