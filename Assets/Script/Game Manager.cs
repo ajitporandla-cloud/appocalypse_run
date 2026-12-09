@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
     public int baseToRemoveCount = 0;
     public Transform basePoolParent;
     public bool isPaused = true;
+    public bool isMenu = true;
     public List<GameObject> basePool = new List<GameObject>();
     public List<GameObject> powerupPrefab;
     public int totalAmmo = 0;

@@ -35,15 +35,19 @@ public class ZombieRandomizer : MonoBehaviour
         }
         else if(other.CompareTag("ShootDetection"))
         {
-            if(GameManager.instance.playerMovement.isjumping)
+            if(GameManager.instance.playerMovement.isjumping || GameManager.instance.totalAmmo == 0)
                 return;
 
             GameManager.instance.playerMovement.shootParticle.SetActive(true);
             zombieList[currentZombieIndex].SetActive(false);
             zombieHair.SetActive(false);
             StartCoroutine(ShowParticle());
-            GameManager.instance.totalAmmo -= 1;
-            UIManager.Instance.UpdateAmmoUI(-0.1f);
+
+            if (GameManager.instance.totalAmmo > 0)
+            {
+                GameManager.instance.totalAmmo -= 1;
+                UIManager.Instance.UpdateAmmoUI(-0.1f);
+            }
         }
     }
 

@@ -24,7 +24,7 @@ public class Movement : MonoBehaviour
     }
     void Update()
     {
-        if (GameManager.instance.isPaused || GameManager.instance.isDeath)
+        if (GameManager.instance.isPaused || GameManager.instance.isDeath || GameManager.instance.isMenu)
             return;
 
         transform.Translate(transform.forward * speed * Time.deltaTime);
