@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: ddbca7d2ec6144c4fba61245ac9ed9ad
+guid: 3b0a644e003ff2346a5c38fd2c788d45
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1407512144506918435
-    second: WhatsApp Image 2026-12-07 at 4.21.01 PM_0
+      213: 7477724682698423964
+    second: resume_button (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WhatsApp Image 2026-12-07 at 4.21.01 PM_0
+      name: resume_button (1)_0
       rect:
         serializedVersion: 2
-        x: 36
-        y: 709
-        width: 429
-        height: 170
+        x: 49
+        y: 126
+        width: 1320
+        height: 505
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 326126e86dc788310800000000000000
-      internalID: 1407512144506918435
+      spriteID: c9ef860faf636c760800000000000000
+      internalID: 7477724682698423964
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 06fdd4db260b9a343a56fe18c587a5c5
+    spriteID: e3c7c4808bac20a449a798786609633c
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WhatsApp Image 2026-12-07 at 4.21.01 PM_0: 1407512144506918435
+      resume_button (1)_0: 7477724682698423964
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
