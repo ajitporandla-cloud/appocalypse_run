@@ -49,6 +49,17 @@ public class ZombieRandomizer : MonoBehaviour
                 UIManager.Instance.UpdateAmmoUI(-0.1f);
             }
         }
+        else if(other.CompareTag("Player"))
+        {
+            if (GameManager.instance.playerMovement.GetComponent<PlayerPowerUpController>().isShieldActive) 
+                return;
+
+            GameManager.instance.isDeath = true;
+            GameManager.instance.playerMovement.GetComponent<Animator>().SetTrigger("Death");
+            GameManager.instance.playerMovement.playerDeath.Play();
+            gameObject.SetActive(false);
+            UIManager.Instance.ShowDeathUI();
+        }
     }
 
     IEnumerator ShowParticle()

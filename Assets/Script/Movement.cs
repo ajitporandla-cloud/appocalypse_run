@@ -16,6 +16,7 @@ public class Movement : MonoBehaviour
     public float high;
     public GameObject shootParticle;
     public ParticleSystem playerCollisionVFX;
+    public ParticleSystem playerDeath;
 
     void Start()
     {

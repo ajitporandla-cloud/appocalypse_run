@@ -6,7 +6,7 @@ public class BaseManager : MonoBehaviour
     public Transform nextBasePosition;
     public bool isPooled = false;
     public GameObject trigger;
-    //public Transform obstacleParent;
+    public Transform obstacleParent;
     public Transform powerupPos;
     public Transform collectableParent;
     
@@ -22,6 +22,7 @@ public class BaseManager : MonoBehaviour
 
         GeneratePowerUp();
         EnableCollectables();
+        EnableObstacles();
     }
 
     private void GeneratePowerUp()
@@ -49,5 +50,11 @@ public class BaseManager : MonoBehaviour
             for (int i = 0; i < collectableParent.childCount; i++)
                 collectableParent.GetChild(i).gameObject.SetActive(true);
         }
+    }
+
+    void EnableObstacles()
+    {
+        for (int i = 0; i < obstacleParent.childCount; i++)
+            obstacleParent.GetChild(i).gameObject.SetActive(true);
     }
 }

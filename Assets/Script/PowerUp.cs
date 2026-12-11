@@ -22,6 +22,7 @@ public class PowerUp : MonoBehaviour
             if (controller != null)
             {
                 controller.ActivatePowerUp(type, duration);
+                UIManager.Instance.StartPowerUpTimer();
             }
 
             // Destroy pickup after activation

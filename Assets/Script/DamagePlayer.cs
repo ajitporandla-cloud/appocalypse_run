@@ -12,6 +12,7 @@ public class DamagePlayer : MonoBehaviour
             GameManager.instance.playerMovement.GetComponent<Animator>().SetTrigger("Death");
             GameManager.instance.playerMovement.playerCollisionVFX.Play();
             gameObject.SetActive(false);
+            UIManager.Instance.ShowDeathUI();
         }
     } 
 }
