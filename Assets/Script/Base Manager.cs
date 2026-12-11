@@ -55,6 +55,11 @@ public class BaseManager : MonoBehaviour
     void EnableObstacles()
     {
         for (int i = 0; i < obstacleParent.childCount; i++)
+        {
             obstacleParent.GetChild(i).gameObject.SetActive(true);
+
+            if(obstacleParent.GetChild(i).GetComponent<ZombieRandomizer>() != null)
+                obstacleParent.GetChild(i).GetComponent<BoxCollider>().enabled = true;
+        }
     }
 }

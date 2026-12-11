@@ -363,7 +363,7 @@ MonoBehaviour:
   nextBasePosition: {fileID: 7918697072882967796}
   isPooled: 0
   trigger: {fileID: 3354069573588025323}
-  obstacleParent: {fileID: 0}
+  obstacleParent: {fileID: 2727441678790629862}
   powerupPos: {fileID: 2865900053663494997}
   collectableParent: {fileID: 1733056044729907827}
 --- !u!1 &6880311647699486322

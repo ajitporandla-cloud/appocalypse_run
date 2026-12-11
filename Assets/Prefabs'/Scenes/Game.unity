@@ -281,6 +281,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: -0.1
       objectReference: {fileID: 0}
+    - target: {fileID: 3716030864040096290, guid: 5c5542fe1c11f8a4495e3a5c0c5722e9, type: 3}
+      propertyPath: obstacleParent
+      value: 
+      objectReference: {fileID: 553163308}
     - target: {fileID: 6405363107752297382, guid: 5c5542fe1c11f8a4495e3a5c0c5722e9, type: 3}
       propertyPath: m_Name
       value: Base 2
@@ -702,6 +706,11 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!4 &460826986 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8237757328450299866, guid: e981a0391b967b9408c78e3559106684, type: 3}
+  m_PrefabInstance: {fileID: 2004695197}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &515821558
 GameObject:
   m_ObjectHideFlags: 0
@@ -954,6 +963,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 520992537}
   m_CullTransparentMesh: 1
+--- !u!4 &553163308 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8039303472948951259, guid: 5c5542fe1c11f8a4495e3a5c0c5722e9, type: 3}
+  m_PrefabInstance: {fileID: 225230394}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &647546178
 GameObject:
   m_ObjectHideFlags: 0
@@ -2619,6 +2633,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7282094925674274351, guid: 39bd7cb60b7d9c444a1b289d0261892b, type: 3}
+      propertyPath: obstacleParent
+      value: 
+      objectReference: {fileID: 1938502495}
     - target: {fileID: 8086677654645357581, guid: 39bd7cb60b7d9c444a1b289d0261892b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -3463,7 +3481,7 @@ MonoBehaviour:
   menuMusic: {fileID: 0}
   gameMusic: {fileID: 8300000, guid: 2286688997ced4e42a397a4e692a07fc, type: 3}
   menuSceneName: MainMenu
-  volume: 0.4
+  volume: 1
 --- !u!82 &1751698573
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3745,6 +3763,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1910460241}
   m_CullTransparentMesh: 1
+--- !u!4 &1938502495 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2636576178717781882, guid: 39bd7cb60b7d9c444a1b289d0261892b, type: 3}
+  m_PrefabInstance: {fileID: 1223318880}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1964025831 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6405363107752297382, guid: 39bd7cb60b7d9c444a1b289d0261892b, type: 3}
@@ -3763,6 +3786,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 816622233}
     m_Modifications:
+    - target: {fileID: 3716030864040096290, guid: e981a0391b967b9408c78e3559106684, type: 3}
+      propertyPath: obstacleParent
+      value: 
+      objectReference: {fileID: 460826986}
     - target: {fileID: 4094008091725826501, guid: e981a0391b967b9408c78e3559106684, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

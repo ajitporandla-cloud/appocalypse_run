@@ -107,6 +107,7 @@ public class UIManager : MonoBehaviour
 
     IEnumerator DeathUICoroutine()
     {
+        pauseButton.SetActive(false);
         yield return new WaitForSeconds(1f);
         deathMenu.SetActive(true);
     }

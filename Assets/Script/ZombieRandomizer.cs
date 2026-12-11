@@ -39,9 +39,11 @@ public class ZombieRandomizer : MonoBehaviour
                 return;
 
             GameManager.instance.playerMovement.shootParticle.SetActive(true);
+
             zombieList[currentZombieIndex].SetActive(false);
             zombieHair.SetActive(false);
-            StartCoroutine(ShowParticle());
+            this.GetComponent<BoxCollider>().enabled = false;
+            StartCoroutine(ShowParticle(this.gameObject));
 
             if (GameManager.instance.totalAmmo > 0)
             {
@@ -58,15 +60,17 @@ public class ZombieRandomizer : MonoBehaviour
             GameManager.instance.playerMovement.GetComponent<Animator>().SetTrigger("Death");
             GameManager.instance.playerMovement.playerDeath.Play();
             gameObject.SetActive(false);
+            zombieList[currentZombieIndex].SetActive(false);
             UIManager.Instance.ShowDeathUI();
         }
     }
 
-    IEnumerator ShowParticle()
+    IEnumerator ShowParticle(GameObject gameObject)
     {
         deathParticle.gameObject.SetActive(true);
         yield return new WaitForSeconds(0.5f);
         deathParticle.gameObject.SetActive(false);
         GameManager.instance.playerMovement.shootParticle.SetActive(false);
+
     }
 }
