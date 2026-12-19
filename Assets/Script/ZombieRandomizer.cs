@@ -39,6 +39,8 @@ public class ZombieRandomizer : MonoBehaviour
                 return;
 
             GameManager.instance.playerMovement.shootParticle.SetActive(true);
+           
+            MusicManager.Instance.PlayGunShotSound();
 
             zombieList[currentZombieIndex].SetActive(false);
             zombieHair.SetActive(false);

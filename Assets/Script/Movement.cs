@@ -39,6 +39,7 @@ public class Movement : MonoBehaviour
         if (currentLane > 0)
         {
             currentLane--;
+            MusicManager.Instance.LaneShiftSound();
             //GetComponent<Animator>().SetTrigger("Left");
             //movementLines.transform.localRotation = Quaternion.Euler(0, 90, 0);
             //movementLines.Play();
@@ -49,6 +50,7 @@ public class Movement : MonoBehaviour
         if (currentLane < 2)
         {
             currentLane++;
+            MusicManager.Instance.LaneShiftSound();
             //GetComponent<Animator>().SetTrigger("Right");
             //movementLines.transform.localRotation = Quaternion.Euler(0, -90, 0);
             //movementLines.Play();
@@ -81,5 +83,13 @@ public class Movement : MonoBehaviour
             GetComponent<Animator>().SetBool("Jump", false);
         }
         transform.position = new Vector3(transform.position.x, newY, transform.position.z);
+    }
+
+    public void PlayFootstepAudio()
+    {
+        if (GameManager.instance.isPaused || GameManager.instance.isDeath || GameManager.instance.isMenu)
+            return;
+
+        MusicManager.Instance.PlayFootStepSound();
     }
 }
