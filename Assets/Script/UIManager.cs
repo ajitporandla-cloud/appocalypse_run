@@ -17,6 +17,8 @@ public class UIManager : MonoBehaviour
     public GameObject pauseMenu;
     public GameObject deathMenu;
     public GameObject pauseButton;
+    public TextMeshProUGUI distanceText;
+    float resetTime = 0;
 
     void Start()
     {
@@ -110,6 +112,11 @@ public class UIManager : MonoBehaviour
         pauseButton.SetActive(false);
         yield return new WaitForSeconds(1f);
         deathMenu.SetActive(true);
+    }
+
+    public void UpdateDistance()
+    {
+        distanceText.text = (int)Time.time + " m";
     }
 }
 

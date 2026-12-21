@@ -17,6 +17,8 @@ public class Movement : MonoBehaviour
     public GameObject shootParticle;
     public ParticleSystem playerCollisionVFX;
     public ParticleSystem playerDeath;
+    public ParticleSystem movementLines;
+    public ParticleSystem jumpLine;
 
     void Start()
     {
@@ -31,6 +33,7 @@ public class Movement : MonoBehaviour
         transform.Translate(transform.forward * speed * Time.deltaTime);
         HandleslideMovement();
         HandleJump();
+        UIManager.Instance.UpdateDistance();
 
         //GetComponent<Animator>().SetBool("Jump", isjumping);
     }
@@ -41,8 +44,8 @@ public class Movement : MonoBehaviour
             currentLane--;
             MusicManager.Instance.LaneShiftSound();
             //GetComponent<Animator>().SetTrigger("Left");
-            //movementLines.transform.localRotation = Quaternion.Euler(0, 90, 0);
-            //movementLines.Play();
+            movementLines.transform.localRotation = Quaternion.Euler(0, -90, 0);
+            movementLines.Play();
         }
     }
     public void MoveRight()
@@ -52,8 +55,8 @@ public class Movement : MonoBehaviour
             currentLane++;
             MusicManager.Instance.LaneShiftSound();
             //GetComponent<Animator>().SetTrigger("Right");
-            //movementLines.transform.localRotation = Quaternion.Euler(0, -90, 0);
-            //movementLines.Play();
+            movementLines.transform.localRotation = Quaternion.Euler(0, 90, 0);
+            movementLines.Play();
         }
     }
     public void Jump()
@@ -64,6 +67,7 @@ public class Movement : MonoBehaviour
         verticalVelocity = jumpForce;
         isjumping = true;
         GetComponent<Animator>().SetBool("Jump", true);
+        jumpLine.Play();
     }
     void HandleslideMovement()
     {
