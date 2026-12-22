@@ -3,7 +3,9 @@ using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using System.Collections.Generic;
 using System;
+using NUnit.Framework;
 
 public class UIManager : MonoBehaviour
 {
@@ -18,7 +20,13 @@ public class UIManager : MonoBehaviour
     public GameObject deathMenu;
     public GameObject pauseButton;
     public TextMeshProUGUI distanceText;
+    public List<Button> soundButton = new List<Button>();
+    public Sprite muteSprite;
+    public Sprite unmuteSprite;
+    public bool isMute = false;
+    private bool updateMuteSprite = false;
     float resetTime = 0;
+
 
     void Start()
     {
@@ -117,6 +125,33 @@ public class UIManager : MonoBehaviour
     public void UpdateDistance()
     {
         distanceText.text = (int)Time.time + " m";
+    }
+
+    public void OnMuteButtonDown()
+    {
+        if(isMute)
+        {
+            isMute = false;
+            AudioListener.volume = 1f;
+        }
+        else
+        {
+            isMute = true;
+            AudioListener.volume = 0f;
+        }
+
+        UpdateMuteSprite(isMute);
+    }
+
+    private void UpdateMuteSprite(bool mute)
+    {
+        for (int i = 0; i < soundButton.Count; i++)
+        {
+            if(mute)
+                soundButton[i].GetComponent<Image>().sprite = muteSprite;
+            else
+                soundButton[i].GetComponent<Image>().sprite = unmuteSprite;
+        }
     }
 }
 

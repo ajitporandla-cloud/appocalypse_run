@@ -25,6 +25,11 @@ public class MusicManager : MonoBehaviour
         }
     }
 
+    private void OnEnable()
+    {
+        AudioListener.volume = 1f;
+    }
+
     public void PlayGunShotSound()
     {
         audioSource.PlayOneShot(gunshotAudio);

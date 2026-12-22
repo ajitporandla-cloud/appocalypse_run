@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: dc82834d7bc9ee54f9433b9608a7a784
+guid: 7a71ff14e93d8714fa74a699c5411b3b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7121300569244799256
-    second: WhatsApp Image 2026-12-07 at 3.48.02 PM (3)_0
+      213: 1870525678025258806
+    second: Gemini_Generated_Image_5d4e9d09f7c17938 (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WhatsApp Image 2026-12-07 at 3.48.02 PM (3)_0
+      name: Gemini_Generated_Image_5d4e9d09f7c17938 (1)_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 635
-        width: 842
-        height: 461
+        x: 122
+        y: 134
+        width: 1098
+        height: 479
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 10, z: 0, w: 7}
+      border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ee606fccde0c2d90800000000000000
-      internalID: -7121300569244799256
+      spriteID: 63731f5913175f910800000000000000
+      internalID: 1870525678025258806
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 0c131f7a5e69b8948bfdd98561014e6e
+    spriteID: b309a60a7b919524d87d97510ed25346
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WhatsApp Image 2026-12-07 at 3.48.02 PM (3)_0: -7121300569244799256
+      Gemini_Generated_Image_5d4e9d09f7c17938 (1)_0: 1870525678025258806
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
