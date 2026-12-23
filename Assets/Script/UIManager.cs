@@ -124,7 +124,8 @@ public class UIManager : MonoBehaviour
 
     public void UpdateDistance()
     {
-        distanceText.text = (int)Time.time + " m";
+        GameManager.instance.totalDistance += 0.5f;
+        distanceText.text = (int)GameManager.instance.totalDistance + " m";
     }
 
     public void OnMuteButtonDown()

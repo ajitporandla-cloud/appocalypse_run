@@ -7,6 +7,7 @@ public class BaseManager : MonoBehaviour
     public bool isPooled = false;
     public GameObject trigger;
     public Transform obstacleParent;
+    public Transform zombieParent;
     public Transform powerupPos;
     public Transform collectableParent;
     
@@ -55,11 +56,14 @@ public class BaseManager : MonoBehaviour
     void EnableObstacles()
     {
         for (int i = 0; i < obstacleParent.childCount; i++)
-        {
             obstacleParent.GetChild(i).gameObject.SetActive(true);
 
-            if(obstacleParent.GetChild(i).GetComponent<ZombieRandomizer>() != null)
-                obstacleParent.GetChild(i).GetComponent<BoxCollider>().enabled = true;
+        for (int i = 0; i < zombieParent.childCount; i++)
+        {
+            zombieParent.GetChild(i).gameObject.SetActive(true);
+
+            if (zombieParent.GetChild(i).GetComponent<ZombieRandomizer>() != null)
+                zombieParent.GetChild(i).GetComponent<BoxCollider>().enabled = true;
         }
     }
 }

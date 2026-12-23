@@ -103,7 +103,7 @@ GameObject:
   - component: {fileID: 8229964327076705305}
   - component: {fileID: 2113667740025446992}
   - component: {fileID: 5285943312978820188}
-  - component: {fileID: 2949595818874907403}
+  - component: {fileID: 8951077260549336078}
   m_Layer: 0
   m_Name: SM_Item_Ammo_Crate_03
   m_TagString: Untagged
@@ -120,7 +120,7 @@ Transform:
   m_GameObject: {fileID: 8243641918092363719}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: -0.5257329, y: 0.0000005531613, z: -11.872487}
+  m_LocalPosition: {x: 0, y: 0.75, z: 0}
   m_LocalScale: {x: 2.5, y: 2.5, z: 2.5}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -219,7 +219,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.2432611, y: 0.09265057, z: 0.19680923}
   m_Center: {x: 0.0000003054738, y: 0.046325285, z: 0.00639043}
---- !u!54 &2949595818874907403
+--- !u!54 &8951077260549336078
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

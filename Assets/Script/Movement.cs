@@ -33,8 +33,6 @@ public class Movement : MonoBehaviour
         transform.Translate(transform.forward * speed * Time.deltaTime);
         HandleslideMovement();
         HandleJump();
-        UIManager.Instance.UpdateDistance();
-
         //GetComponent<Animator>().SetBool("Jump", isjumping);
     }
     public void MoveLeft()
@@ -95,5 +93,6 @@ public class Movement : MonoBehaviour
             return;
 
         MusicManager.Instance.PlayFootStepSound();
+        UIManager.Instance.UpdateDistance();
     }
 }
