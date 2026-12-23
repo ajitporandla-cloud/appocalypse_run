@@ -8,7 +8,6 @@ public class GameManager : MonoBehaviour
     public List<GameObject> baseList = new List<GameObject>();
     public List<GameObject> basePrefabList = new List<GameObject>();
     public Transform nextBasePosition;
-    public GameObject basePrefab;
     public Transform baseParent;
     public int baseToRemoveCount = 0;
     public Transform basePoolParent;

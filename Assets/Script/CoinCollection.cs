@@ -7,7 +7,6 @@ public class CoinCollection : MonoBehaviour
     CoinManager coinManager;
     [SerializeField] Vector3 initPos;
     bool isMagnetized;
-    bool collected = false;
     bool hasMoved = false;
 
     private void Start()
@@ -42,21 +41,10 @@ public class CoinCollection : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (collected) return;
-
         if (other.CompareTag("Player"))
         {
-            collected = true;
             GameManager.instance.totalAmmo += 1;
             UIManager.Instance.UpdateAmmoUI(0.1f);
-
-            //if (collectEffect != null)
-            //{
-            //    GameObject effect = Instantiate(collectEffect, transform.position, Quaternion.identity);
-            //    coinManager.AddCoin(1);
-            //    Destroy(effect, 3f);
-            //}
-
             this.gameObject.SetActive(false);
         }
         else if(other.CompareTag("Magnet"))

@@ -44,7 +44,7 @@ public class UIManager : MonoBehaviour
 
     public void UpdateAmmoUI(float value)
     {
-        if (ammoCounterImage.fillAmount < 1)
+        if (ammoCounterImage.fillAmount <= 1)
             ammoCounterImage.fillAmount += value;
     }
 
