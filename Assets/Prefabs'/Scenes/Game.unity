@@ -8003,6 +8003,9 @@ MonoBehaviour:
   footstepAudio: {fileID: 8300000, guid: 2ba5d7694c80e3e43aeb72356a877da1, type: 3}
   laneshiftAudio: {fileID: 8300000, guid: 3ed68967b7688b9408fa06c18dd2a905, type: 3}
   deathAudio: {fileID: 8300000, guid: f1859fb24e1ad7749a6a827571390c22, type: 3}
+  ammoCollectAudio: {fileID: 8300000, guid: aada8bac116c3da4981fd5e16ecba288, type: 3}
+  powerupStartAudio: {fileID: 8300000, guid: 259a4bae26eea3046a1bee6f8c42701f, type: 3}
+  powerupEndAudio: {fileID: 8300000, guid: 9aec3b48d4fd86445af39fae46e49a4e, type: 3}
 --- !u!82 &1751698573
 AudioSource:
   m_ObjectHideFlags: 0
@@ -8747,6 +8750,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4097764229569274763, guid: 878fbe8ff871b404e8b0cdb565de5748, type: 3}
+      propertyPath: m_Range
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4097764229569274763, guid: 878fbe8ff871b404e8b0cdb565de5748, type: 3}
+      propertyPath: m_Intensity
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5471597839462143004, guid: 878fbe8ff871b404e8b0cdb565de5748, type: 3}
       propertyPath: m_Name
       value: Main Menu 1
@@ -8793,6 +8804,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7559922821391463430, guid: 878fbe8ff871b404e8b0cdb565de5748, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7627921883354988641, guid: 878fbe8ff871b404e8b0cdb565de5748, type: 3}
+      propertyPath: m_Range
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7627921883354988641, guid: 878fbe8ff871b404e8b0cdb565de5748, type: 3}
+      propertyPath: m_Intensity
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

@@ -10,6 +10,9 @@ public class MusicManager : MonoBehaviour
     [SerializeField] private AudioClip footstepAudio;
     [SerializeField] private AudioClip laneshiftAudio;
     [SerializeField] private AudioClip deathAudio;
+    [SerializeField] private AudioClip ammoCollectAudio;
+    [SerializeField] private AudioClip powerupStartAudio;
+    [SerializeField] private AudioClip powerupEndAudio;
 
     private void Start()
     {
@@ -48,5 +51,20 @@ public class MusicManager : MonoBehaviour
     public void DeathSound()
     {
         audioSource.PlayOneShot(deathAudio);
+    }
+
+    public void PlayAmmoCollectAudio()
+    {
+        audioSource.PlayOneShot(ammoCollectAudio);
+    }
+
+    public void PlayPowerCollectAudio()
+    {
+        audioSource.PlayOneShot(powerupStartAudio);
+    }
+
+    public void PlayPowerEndAudio()
+    {
+        audioSource.PlayOneShot(powerupEndAudio);
     }
 }

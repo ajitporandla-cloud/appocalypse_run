@@ -92,6 +92,7 @@ public class UIManager : MonoBehaviour
     public void StartPowerUpTimer()
     {
         powerupCounterImage.fillAmount = 1f;
+        MusicManager.Instance.PlayPowerCollectAudio();
         StartCoroutine(ReduceToZeroOverTime(1f, 5f));
     }
 
@@ -108,6 +109,7 @@ public class UIManager : MonoBehaviour
         }
 
         powerupCounterImage.fillAmount = 0f;
+        MusicManager.Instance.PlayPowerEndAudio();
     }
 
     public void ShowDeathUI()
@@ -118,7 +120,9 @@ public class UIManager : MonoBehaviour
     IEnumerator DeathUICoroutine()
     {
         pauseButton.SetActive(false);
-        yield return new WaitForSeconds(1f);
+        distanceText.gameObject.SetActive(false);
+        MusicManager.Instance.DeathSound();
+        yield return new WaitForSeconds(2f);
         deathMenu.SetActive(true);
     }
 

@@ -19,6 +19,7 @@ public class Movement : MonoBehaviour
     public ParticleSystem playerDeath;
     public ParticleSystem movementLines;
     public ParticleSystem jumpLine;
+    private bool resetDeathPos;
 
     void Start()
     {
@@ -28,7 +29,16 @@ public class Movement : MonoBehaviour
     void Update()
     {
         if (GameManager.instance.isPaused || GameManager.instance.isDeath || GameManager.instance.isMenu)
+        {
+            if(GameManager.instance.isDeath)
+            {
+                Vector3 pos = this.transform.position;
+                pos.y = groundY;
+                this.transform.position = pos;
+            }
+
             return;
+        }
 
         transform.Translate(transform.forward * speed * Time.deltaTime);
         HandleslideMovement();

@@ -45,6 +45,7 @@ public class CoinCollection : MonoBehaviour
         {
             GameManager.instance.totalAmmo += 1;
             UIManager.Instance.UpdateAmmoUI(0.1f);
+            MusicManager.Instance.PlayAmmoCollectAudio();
             this.gameObject.SetActive(false);
         }
         else if(other.CompareTag("Magnet"))
