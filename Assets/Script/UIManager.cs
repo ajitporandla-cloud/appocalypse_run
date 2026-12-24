@@ -27,6 +27,9 @@ public class UIManager : MonoBehaviour
     private bool updateMuteSprite = false;
     float resetTime = 0;
 
+    float worldUIPosY;
+    float worldUICanvasPosY;
+
 
     void Start()
     {
@@ -40,6 +43,20 @@ public class UIManager : MonoBehaviour
             Instance = this;
             DontDestroyOnLoad(gameObject);
         }
+
+        worldUIPosY = ammoCounterImage.transform.position.y;
+        worldUICanvasPosY = ammoCounterImage.transform.parent.position.y;
+    }
+
+    private void Update()
+    {
+        Vector3 worldCanvasPos = ammoCounterImage.transform.parent.position;
+        worldCanvasPos.y = worldUICanvasPosY;
+        ammoCounterImage.transform.parent.position = worldCanvasPos;
+
+        Vector3 worldUIPosY = ammoCounterImage.transform.position;
+        worldUIPosY.y = worldUICanvasPosY;
+        ammoCounterImage.transform.position = worldUIPosY;
     }
 
     public void UpdateAmmoUI(float value)
@@ -93,6 +110,7 @@ public class UIManager : MonoBehaviour
     {
         powerupCounterImage.fillAmount = 1f;
         MusicManager.Instance.PlayPowerCollectAudio();
+        GameManager.instance.isPowerupActive = true;
         StartCoroutine(ReduceToZeroOverTime(1f, 5f));
     }
 
@@ -110,6 +128,7 @@ public class UIManager : MonoBehaviour
 
         powerupCounterImage.fillAmount = 0f;
         MusicManager.Instance.PlayPowerEndAudio();
+        GameManager.instance.isPowerupActive = false;
     }
 
     public void ShowDeathUI()

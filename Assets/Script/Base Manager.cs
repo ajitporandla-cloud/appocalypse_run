@@ -28,6 +28,8 @@ public class BaseManager : MonoBehaviour
 
     private void GeneratePowerUp()
     {
+        if (GameManager.instance.isPowerupActive) return;
+
         if(powerupObj != null)
             Destroy(powerupObj);
 

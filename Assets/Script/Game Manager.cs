@@ -19,6 +19,7 @@ public class GameManager : MonoBehaviour
     public Movement playerMovement;
     public bool isDeath;
     public float totalDistance = 0;
+    public bool isPowerupActive = false;
     
     private void Start()
     {
